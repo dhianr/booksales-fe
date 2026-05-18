@@ -1,66 +1,67 @@
-import { Link } from "react-router-dom";
-
 export default function Footer() {
-
   return (
-    <footer className="border-t-2 bg-white md:p-8 lg:p-10 dark:bg-gray-800">
+    <footer className="bg-white md:p-3 lg:p-6 dark:bg-gray-800">
       <div className="mx-auto max-w-screen-xl text-center">
+        <div className="flex justify-center gap-4 mb-2">
+          <a
+            href="https://chat.whatsapp.com/HYdxk0DA8fY64vG9nD2cet"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 p-3"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="#00e630"
+                d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23c-1.48 0-2.93-.39-4.19-1.15l-.3-.17l-3.12.82l.83-3.04l-.2-.32a8.2 8.2 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24M8.53 7.33c-.16 0-.43.06-.66.31c-.22.25-.87.86-.87 2.07c0 1.22.89 2.39 1 2.56c.14.17 1.76 2.67 4.25 3.73c.59.27 1.05.42 1.41.53c.59.19 1.13.16 1.56.1c.48-.07 1.46-.6 1.67-1.18s.21-1.07.15-1.18c-.07-.1-.23-.16-.48-.27c-.25-.14-1.47-.74-1.69-.82c-.23-.08-.37-.12-.56.12c-.16.25-.64.81-.78.97c-.15.17-.29.19-.53.07c-.26-.13-1.06-.39-2-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.12-.24-.01-.39.11-.5c.11-.11.27-.29.37-.44c.13-.14.17-.25.25-.41c.08-.17.04-.31-.02-.43c-.06-.11-.56-1.35-.77-1.84c-.2-.48-.4-.42-.56-.43c-.14 0-.3-.01-.47-.01"
+              />
+            </svg>
+          </a>
 
-        <ul className="flex flex-wrap justify-center items-center mb-6 text-gray-900 dark:text-white gap-4">
-          <li>
-            <Link to={"/books"} className="hover:text-indigo-600 transition-colors">
-              Koleksi Buku
-            </Link>
-          </li>
-          <li>
-            <Link to={"/login"} className="hover:text-indigo-600 transition-colors">
-            Login
-            </Link>
-          </li>
-          <li>
-            <Link to={"/"} className="hover:text-indigo-600 transition-colors">
-              Tentang Kami
-            </Link>
-          </li>
-          <li>
-            <Link to={"/"} className="hover:text-indigo-600 transition-colors">
-              FAQ
-            </Link>
-          </li>
-          <li>
-            <Link to={"/"} className="hover:text-indigo-600 transition-colors">
-              Kontak
-            </Link>
-          </li>
-        </ul>
+          <a
+            href="mailto:lenteraspace@example.com"
+            className="flex items-center gap-3 p-3"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="#ffde59"
+                d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2zm-2 0l-8 5l-8-5zm0 12H4V8l8 5l8-5z"
+              />
+            </svg>
+          </a>
 
-        <div className="flex justify-center gap-4 mb-6">
-          <a href="#" className="text-gray-500 hover:text-indigo-600 transition-colors dark:text-gray-400">
-            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-            </svg>
-          </a>
-          <a href="#" className="text-gray-500 hover:text-indigo-600 transition-colors dark:text-gray-400">
-            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M21.8 5a6.5 6.5 0 0 1-1.8.5 3.2 3.2 0 0 0 1.4-1.8 6.3 6.3 0 0 1-2 .8 3.1 3.1 0 0 0-5.4 2.8 8.8 8.8 0 0 1-6.4-3.3 3.2 3.2 0 0 0 1 4.2 3.2 3.2 0 0 1-1.4-.4v.1a3.2 3.2 0 0 0 2.5 3.1 3.1 3.1 0 0 1-1.4.1 3.2 3.2 0 0 0 3 2.2 6.4 6.4 0 0 1-4.7 1.3 9 9 0 0 0 13.7-8 6.5 6.5 0 0 0 1.6-2.2z"/>
-            </svg>
-          </a>
-          <a href="#" className="text-gray-500 hover:text-indigo-600 transition-colors dark:text-gray-400">
-            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 2.2c-5.4 0-9.8 4.4-9.8 9.8 0 4.3 2.8 8 6.7 9.3.5.1.7-.2.7-.5v-1.8c-2.7.6-3.3-1.3-3.3-1.3-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1 .8-.2 1.6-.3 2.4-.3.8 0 1.6.1 2.4.3 1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.5 4.9.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5 3.9-1.3 6.7-5 6.7-9.3 0-5.4-4.4-9.8-9.8-9.8z"/>
-            </svg>
-          </a>
-          <a href="#" className="text-gray-500 hover:text-indigo-600 transition-colors dark:text-gray-400">
-            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0z"/>
-              <path d="M12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8z"/>
-              <circle cx="18.406" cy="5.594" r="1.44"/>
+          <a
+            href="https://instagram.com/lenteraspace.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 p-3"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="#e700d8"
+                d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3"
+              />
             </svg>
           </a>
         </div>
 
         <span className="text-sm text-gray-500 sm:text-center dark:text-gray-400">
-          © {new Date().getFullYear()} BookSales. All Rights Reserved.
+          © {new Date().getFullYear()} Dinda Nurfadhia - Lentera Space. All
+          Rights Reserved.
         </span>
       </div>
     </footer>

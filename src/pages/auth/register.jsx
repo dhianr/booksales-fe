@@ -64,26 +64,39 @@ export default function Register() {
 
   return (
     <>
-      <section className="bg-gray-50 dark:bg-gray-900">
-        <div className="flex flex-col items-center justify-center px-6 py-8 mx-auto md:h-screen lg:py-0">
-          <div className="w-full bg-white rounded-lg shadow dark:border md:mt-0 sm:max-w-md xl:p-0 dark:bg-gray-800 dark:border-gray-700">
-            <div className="p-6 space-y-4 md:space-y-6 sm:p-8">
-              <h1 className="text-xl font-bold leading-tight tracking-tight text-gray-900 md:text-2xl dark:text-white">
-                Create an account
+      <section className="bg-gray-50 dark:bg-gray-900 min-h-screen flex items-center justify-center">
+      <div className="container mx-auto px-4 py-6 md:py-8">
+        <div className="flex flex-col md:flex-row items-stretch justify-center">
+          
+          <div className="hidden md:block">
+            <img 
+              src="/bg2.jpg" 
+              alt="" 
+              className="h-full w-auto rounded-l-lg object-cover" 
+              style={{ maxHeight: "660px" }}
+            />
+          </div>
+
+          {/* Form Register */}
+          <div className="bg-white rounded-lg md:rounded-l-none md:rounded-r-lg shadow dark:border dark:bg-gray-800 dark:border-gray-700 w-full md:w-[420px]">
+            <div className="flex justify-center pt-6 md:pt-8">
+              <img
+                src="/logo2.svg"
+                alt="Logo"
+                className="w-16 h-16 md:w-20 md:h-20 lg:w-28 lg:h-28 object-contain"
+              />
+            </div>
+            <div className="p-4 space-y-4 md:p-6 md:space-y-6 sm:p-8">
+              <h1 className="text-lg md:text-xl lg:text-2xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white text-center">
+                Buat Akun Baru
               </h1>
 
-              {error && <div className="text-red-500 text-sm">{error}</div>}
-              <form
-                onSubmit={handleSubmit}
-                className="space-y-4 md:space-y-6"
-                action="#"
-              >
+              {error && <div className="text-red-500 text-sm text-center">{error}</div>}
+
+              <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
                 <div>
-                  <label
-                    htmlFor="name"
-                    className="block mb-2 text-sm font-medium text-gray-900 dark:text-white"
-                  >
-                    Your name
+                  <label htmlFor="name" className="block mb-2 text-sm font-medium text-gray-900 dark:text-white">
+                    Nama Lengkap
                   </label>
                   <input
                     type="text"
@@ -91,17 +104,15 @@ export default function Register() {
                     id="name"
                     value={formData.name}
                     onChange={handleChange}
-                    className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-indigo-600 focus:border-indigo-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
-                    placeholder="name"
+                    className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-indigo-600 focus:border-indigo-600 block w-full p-2.5 dark:bg-gray-700 dark:border-yellow-300 dark:placeholder-gray-400 dark:text-white"
+                    placeholder="Nama lengkap"
                     required
                   />
                 </div>
+
                 <div>
-                  <label
-                    htmlFor="email"
-                    className="block mb-2 text-sm font-medium text-gray-900 dark:text-white"
-                  >
-                    Your email
+                  <label htmlFor="email" className="block mb-2 text-sm font-medium text-gray-900 dark:text-white">
+                    Email Kamu
                   </label>
                   <input
                     type="email"
@@ -109,18 +120,15 @@ export default function Register() {
                     id="email"
                     value={formData.email}
                     onChange={handleChange}
-                    className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-indigo-600 focus:border-indigo-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                    className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-indigo-600 focus:border-indigo-600 block w-full p-2.5 dark:bg-gray-700 dark:border-yellow-300 dark:placeholder-gray-400 dark:text-white"
                     placeholder="name@company.com"
                     required
                   />
                 </div>
 
                 <div>
-                  <label
-                    htmlFor="password"
-                    className="block mb-2 text-sm font-medium text-gray-900 dark:text-white"
-                  >
-                    Password
+                  <label htmlFor="password" className="block mb-2 text-sm font-medium text-gray-900 dark:text-white">
+                    Kata Sandi
                   </label>
                   <input
                     type="password"
@@ -129,55 +137,50 @@ export default function Register() {
                     value={formData.password}
                     onChange={handleChange}
                     placeholder="••••••••"
-                    className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-indigo-600 focus:border-indigo-600 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                    className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-indigo-600 focus:border-indigo-600 block w-full p-2.5 dark:bg-gray-700 dark:border-yellow-300 dark:placeholder-gray-400 dark:text-white"
                     required
                   />
                 </div>
+
                 <div className="flex items-start">
                   <div className="flex items-center h-5">
                     <input
                       id="terms"
                       aria-describedby="terms"
                       type="checkbox"
-                      className="w-4 h-4 border border-gray-300 rounded bg-gray-50 focus:ring-3 focus:ring-indigo-300 dark:bg-gray-700 dark:border-gray-600 dark:focus:ring-indigo-600 dark:ring-offset-gray-800"
-                      required=""
+                      className="w-4 h-4 border border-gray-300 rounded bg-gray-50 focus:ring-3 focus:ring-indigo-300 dark:bg-gray-700 dark:border-gray-600"
+                      required
                     />
                   </div>
                   <div className="ml-3 text-sm">
-                    <label
-                      htmlFor="terms"
-                      className="font-light text-gray-500 dark:text-gray-300"
-                    >
-                      I accept the{" "}
-                      <a
-                        className="font-medium text-indigo-600 hover:underline dark:text-indigo-500"
-                        href="#"
-                      >
-                        Terms and Conditions
-                      </a>
+                    <label htmlFor="terms" className="font-light text-gray-500 dark:text-gray-300">
+                      Saya menerima{" "}
+                      <Link className="font-medium text-indigo-600 hover:underline dark:text-yellow-500" to={""}>
+                        Syarat & Ketentuan
+                      </Link>
                     </label>
                   </div>
                 </div>
+
                 <button
                   type="submit"
-                  className="w-full text-white bg-indigo-600 hover:bg-indigo-700 focus:ring-4 focus:outline-none focus:ring-indigo-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-indigo-600 dark:hover:bg-indigo-700 dark:focus:ring-indigo-800"
+                  className="w-full text-gray-900 bg-indigo-600 hover:bg-indigo-700 focus:ring-4 focus:outline-none focus:ring-indigo-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-yellow-500 dark:hover:bg-indigo-700"
                 >
-                  {loading ? "Create an Account..." : "Register"}
+                  {loading ? "Memproses..." : "Daftar"}
                 </button>
-                <p className="text-sm font-light text-gray-500 dark:text-gray-400">
-                  Already have an account?{" "}
-                  <Link
-                    to={"/login"}
-                    className="font-medium text-indigo-600 hover:underline dark:text-indigo-500"
-                  >
-                    Login here
+
+                <p className="text-sm font-light text-gray-500 dark:text-gray-400 text-center">
+                  Sudah punya akun?{" "}
+                  <Link to="/login" className="font-medium text-indigo-600 hover:underline dark:text-yellow-300">
+                    Masuk di sini
                   </Link>
                 </p>
               </form>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
     </>
   );
 }

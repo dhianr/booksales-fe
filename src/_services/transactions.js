@@ -1,13 +1,17 @@
 import { API } from "../_api"
 
 export const getTransactions = async () => {
-  const { data } = await API.get("/transactions", {
+  const token = localStorage.getItem('accessToken');
+  console.log("Token yang dikirim:", token); // Cek token
+  
+  const response = await API.get("/transactions", {
     headers: {
-      "Authorization": `Bearer ${localStorage.getItem('accessToken')}`
+      Authorization: `Bearer ${token}`
     }
-  })
-  return data.data
+  });
+  return response.data;
 }
+
 
 export const createTransaction = async (data) => {
   try {
@@ -21,4 +25,22 @@ export const createTransaction = async (data) => {
     console.log(error)
     throw error
   }
+}
+
+export const showTransaction = async (id) => {
+  const response = await API.get(`/transactions/${id}`, {
+    headers: {
+      Authorization: `Bearer ${localStorage.getItem("accessToken")}`,
+    },
+  });
+  return response.data;
+}
+
+export const deleteTransaction = async (id) => {
+  const response = await API.delete(`/transactions/${id}`, {
+    headers: {
+      Authorization: `Bearer ${localStorage.getItem('accessToken')}`
+    }
+  });
+  return response.data;
 }
